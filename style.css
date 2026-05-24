@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #f4f6fb;
+  color: #222;
+}
+
+.app {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 24px;
+}
+
+#word {
+  font-size: 36px;
+  margin: 24px 0;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2f6fed;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.choice-btn {
+  background: #eef2ff;
+  color: #222;
+  border: 1px solid #c7d2fe;
+}
+
+.correct {
+  background: #22c55e !important;
+  color: white;
+}
+
+.wrong {
+  background: #ef4444 !important;
+  color: white;
+}
+
+.hidden {
+  display: none;
+}
+
+#feedback {
+  font-weight: bold;
+  min-height: 24px;
+}
+
+#wrong-list {
+  text-align: left;
+  margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+  .app {
+    margin: 16px;
+    padding: 20px;
+  }
+
+  #word {
+    font-size: 30px;
+  }
+}

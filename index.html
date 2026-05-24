@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>英単語テスト</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>英単語テスト</h1>
+
+    <div id="start-screen">
+      <p>英単語の意味を4択で答えよう！</p>
+      <button id="start-btn">スタート</button>
+    </div>
+
+    <div id="quiz-screen" class="hidden">
+      <p id="progress"></p>
+      <h2 id="word"></h2>
+      <div id="choices"></div>
+      <p id="feedback"></p>
+      <button id="next-btn" class="hidden">次へ</button>
+    </div>
+
+    <div id="result-screen" class="hidden">
+      <h2>結果</h2>
+      <p id="score"></p>
+      <div id="wrong-list"></div>
+      <button id="restart-btn">もう一度</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
